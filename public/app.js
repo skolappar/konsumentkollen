@@ -91,15 +91,18 @@
   function ritaKarta() {
     const u = S.uppgifter[S.idx];
     el.karta.innerHTML = "";
-    u.noder.forEach((nod, i) => {
-      if (i) {
-        const p = document.createElement("span");
-        p.className = "pil"; p.setAttribute("aria-hidden", "true"); p.textContent = "→";
-        el.karta.appendChild(p);
-      }
+    /* shuffle the cards: in the data the cheapest pack is nearly always the middle one */
+    const ordning = u.noder.map((_, i) => i);
+    for (let k = ordning.length - 1; k > 0; k--) {
+      const j = Math.floor(Math.random() * (k + 1));
+      const t = ordning[k]; ordning[k] = ordning[j]; ordning[j] = t;
+    }
+    ordning.forEach((i) => {
+      const nod = u.noder[i];
       const b = document.createElement("button");
       b.type = "button";
       b.className = "nod";
+      b.dataset.i = i;
       b.setAttribute("aria-label", nod.namn + (nod.detalj ? ", " + nod.detalj : ""));
       b.innerHTML = '<span class="ik">' + ikon(nod.ikon) + "</span><span class=\"nm\">" + nod.namn +
         "</span>" + (nod.detalj ? '<span class="dt">' + nod.detalj + "</span>" : "");
@@ -145,7 +148,7 @@
       if (S.fel === 1) säg(D.FEL1);
       else {
         säg(D.FEL2);
-        const rattKnapp = el.karta.querySelectorAll(".nod")[u.ratt];
+        const rattKnapp = el.karta.querySelector('.nod[data-i="' + u.ratt + '"]');
         if (rattKnapp) rattKnapp.classList.add("puls");
       }
     }
@@ -204,7 +207,7 @@
   /* dev/testkrok */
   window.__spel = {
     S, startaNiva, visaUppgift, nasta, valjNod: (i) => {
-      const b = el.karta.querySelectorAll(".nod")[i];
+      const b = el.karta.querySelector('.nod[data-i="' + i + '"]');
       if (b) valj(i, b);
     },
     rattIndex: () => S.uppgifter[S.idx].ratt,

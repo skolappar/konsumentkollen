@@ -5,7 +5,7 @@ window.__ROST = {
  "Tre mjölkpaket. Vilket är billigast per liter?": "fe8e582dbf",
  "Rätt! 1,5-literspaketet kostar 16,50 delat med 1,5, alltså 11 kr per liter. Ettliterspaketet kostar 12 kr per liter och tvåliterspaketet 12,50 kr per liter. Samma mjölk, men olika pris per liter – det är därför jämförpriset finns på hyllkanten.": "958e9c7919",
  "Tre påsar ris. Vilken är billigast per kilo?": "66d41a5f9e",
- "Rätt! 2-kilos pase kostar 50 delat med 2, alltså 25 kr per kilo. 1 kg kostar 28 kr per kilo och 5 kg kostar 135 delat med 5, alltså 27 kr per kilo. Den stora påsen är inte alltid billigast per kilo.": "6d9a821a7d",
+ "Rätt! 2-kilospåsen kostar 50 delat med 2, alltså 25 kr per kilo. 1 kg kostar 28 kr per kilo och 5 kg kostar 135 delat med 5, alltså 27 kr per kilo. Den stora påsen är inte alltid billigast per kilo.": "6d9a821a7d",
  "Tre flaskor juice. Vilken är billigast per liter?": "4b06d2fbb7",
  "Rätt! 30 kr delat med 1,5 liter är 20 kr per liter. Ettlitersflaskan kostar 22 kr per liter och tvålitersflaskan 21 kr per liter. Mellanstorleken är billigast den här gången.": "e120bce319",
  "Tre paket tvättmedel. Vilket är billigast per kilo?": "90d21e27b5",

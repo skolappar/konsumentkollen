@@ -33,7 +33,7 @@ window.JAMFOR = {
         { namn: "5 kg", detalj: "135 kr", ikon: "pase", pris: 135, mangd: 5 }
       ],
       ratt: 1,
-      forklaring: "2-kilos pase kostar 50 delat med 2, alltså 25 kr per kilo. 1 kg kostar 28 kr per kilo och 5 kg kostar 135 delat med 5, alltså 27 kr per kilo. Den stora påsen är inte alltid billigast per kilo."
+      forklaring: "2-kilospåsen kostar 50 delat med 2, alltså 25 kr per kilo. 1 kg kostar 28 kr per kilo och 5 kg kostar 135 delat med 5, alltså 27 kr per kilo. Den stora påsen är inte alltid billigast per kilo."
     },
     {
       niva: 0, system: "Juice",
